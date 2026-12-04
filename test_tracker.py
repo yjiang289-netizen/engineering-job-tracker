@@ -91,3 +91,32 @@ class TestV3(unittest.TestCase):
             with patch('tracker.ROOT',p),patch('tracker.read_source',return_value=([j],False,'1 listing')):main()
             hist=json.loads((p/'data/history.json').read_text());data=json.loads((p/'site/jobs.json').read_text())
             self.assertEqual(hist['Test|123']['first_seen'],'2026-11-01');self.assertFalse(hist['Test|456']['active']);self.assertEqual(data['successful'],['Test']);self.assertEqual(len(data['jobs']),1);self.assertTrue((p/'site/jobs.csv').exists())
+
+
+class TestV31(unittest.TestCase):
+    def test_retry_delay(self):
+        from tracker import retry_delay
+        from datetime import datetime, timezone
+        self.assertEqual(retry_delay('120'),120)
+        self.assertEqual(retry_delay(None),60)
+        self.assertEqual(retry_delay('Fri, 04 Dec 2026 12:01:00 GMT',datetime(2026,12,4,12,0,tzinfo=timezone.utc)),60)
+    def test_429_retry_then_success(self):
+        from tracker import get
+        from urllib.error import HTTPError
+        url='https://example.wd1.myworkdayjobs.com/test'
+        with patch('tracker.WD_STARTED',None),patch('tracker.WD_STOP',''),patch('tracker.WD_LAST',0),patch('tracker.time.sleep') as sleep,patch('tracker._get_once',side_effect=[HTTPError(url,429,'Too Many Requests',{'Retry-After':'5'},None),{'ok':True}]) as req:
+            self.assertEqual(get(url),{'ok':True});self.assertEqual(req.call_count,2);sleep.assert_any_call(5.0)
+    def test_long_retry_after_defers_workday(self):
+        from tracker import get, WorkdayDeferred
+        from urllib.error import HTTPError
+        url='https://example.wd1.myworkdayjobs.com/test'
+        with patch('tracker.WD_STARTED',None),patch('tracker.WD_STOP',''),patch('tracker.WD_LAST',0),patch('tracker.time.sleep'),patch('tracker._get_once',side_effect=HTTPError(url,429,'Too Many Requests',{'Retry-After':'3600'},None)) as req:
+            with self.assertRaises(WorkdayDeferred):get(url)
+            with self.assertRaises(WorkdayDeferred):get(url)
+            self.assertEqual(req.call_count,1)
+    def test_lca_summary_shape(self):
+        from tracker import history_evidence
+        data={'period':'FY2025 Q4 cumulative','source':'https://www.dol.gov/','counts':{'Example':{'count':3,'names':['Example Inc.']}},'rows_checked':1000}
+        self.assertEqual(history_evidence('Example',data)['lca_count'],3)
+        self.assertIsNone(history_evidence('Other',data)['lca_count'])
+
