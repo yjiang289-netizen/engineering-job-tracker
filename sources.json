@@ -2,96 +2,1373 @@
   {
     "company": "Redwood Materials",
     "provider": "greenhouse",
-    "board": "redwoodmaterials"
+    "board": "redwoodmaterials",
+    "verification": "V2 screenshot: successful",
+    "aliases": [
+      "Redwood Materials Inc"
+    ]
   },
   {
     "company": "Sila",
     "provider": "greenhouse",
-    "board": "silananotechnologies"
+    "board": "silananotechnologies",
+    "verification": "V2 screenshot: successful",
+    "aliases": [
+      "Sila Nanotechnologies Inc"
+    ]
   },
   {
     "company": "Form Energy",
     "provider": "ashby",
-    "board": "formenergy"
+    "board": "formenergy",
+    "verification": "V2 screenshot: successful",
+    "aliases": [
+      "Form Energy Inc"
+    ]
   },
   {
     "company": "Mainspring Energy",
     "provider": "lever",
-    "board": "mainspringenergy"
+    "board": "mainspringenergy",
+    "verification": "V2 screenshot: successful",
+    "aliases": []
   },
   {
     "company": "Harbinger Motors",
     "provider": "greenhouse",
-    "board": "harbingermotors"
+    "board": "harbingermotors",
+    "verification": "V2 screenshot: successful",
+    "aliases": []
   },
   {
     "company": "Neuralink",
     "provider": "greenhouse",
-    "board": "neuralink"
+    "board": "neuralink",
+    "verification": "V2 screenshot: successful",
+    "aliases": [
+      "Neuralink Corp"
+    ]
   },
   {
     "company": "Nordic Naturals",
     "provider": "greenhouse",
-    "board": "nordicnaturals"
+    "board": "nordicnaturals",
+    "verification": "V2 screenshot: successful",
+    "aliases": []
   },
   {
     "company": "T1 Energy",
     "provider": "ashby",
-    "board": "t1energy"
+    "board": "t1energy",
+    "verification": "V2 screenshot: successful",
+    "aliases": []
   },
   {
     "company": "Atum Works",
     "provider": "ashby",
-    "board": "AtumWorks"
+    "board": "AtumWorks",
+    "verification": "V2 screenshot: successful",
+    "aliases": []
   },
   {
     "company": "Stone Power",
     "provider": "ashby",
-    "board": "stonepower"
+    "board": "stonepower",
+    "verification": "V2 screenshot: successful",
+    "aliases": []
   },
   {
     "company": "Lumilens",
     "provider": "ashby",
-    "board": "lumilens"
+    "board": "lumilens",
+    "verification": "V2 screenshot: successful",
+    "aliases": []
   },
   {
     "company": "Neurophos",
     "provider": "ashby",
-    "board": "neurophos"
+    "board": "neurophos",
+    "verification": "V2 screenshot: successful",
+    "aliases": []
   },
   {
     "company": "Lucid Motors",
     "provider": "greenhouse",
-    "board": "lucidmotors"
+    "board": "lucidmotors",
+    "verification": "V2 screenshot: successful",
+    "aliases": [
+      "Lucid USA Inc"
+    ]
   },
   {
     "company": "Substrate",
     "provider": "ashby",
-    "board": "substrate"
+    "board": "substrate",
+    "verification": "V2 screenshot: successful",
+    "aliases": []
   },
   {
     "company": "Periodic Labs",
     "provider": "ashby",
-    "board": "periodic-labs"
+    "board": "periodic-labs",
+    "verification": "V2 screenshot: successful",
+    "aliases": []
   },
   {
     "company": "Fab2",
     "provider": "ashby",
-    "board": "Fab2"
+    "board": "Fab2",
+    "verification": "V2 screenshot: successful",
+    "aliases": []
   },
   {
     "company": "Karman Industries",
     "provider": "ashby",
-    "board": "Karman Industries"
+    "board": "Karman Industries",
+    "verification": "V2 screenshot: successful",
+    "aliases": []
   },
   {
     "company": "Pivotal",
     "provider": "lever",
-    "board": "pivotal"
+    "board": "pivotal",
+    "verification": "V2 screenshot: successful",
+    "aliases": []
   },
   {
     "company": "Odin Dynamics",
     "provider": "lever",
-    "board": "odin-dynamics"
+    "board": "odin-dynamics",
+    "verification": "V2 screenshot: successful",
+    "aliases": []
+  },
+  {
+    "company": "Applied Materials",
+    "provider": "workday",
+    "board": "External",
+    "host": "amat.wd1.myworkdayjobs.com",
+    "verification": "public career URL located; API untested",
+    "aliases": [
+      "Applied Materials Inc"
+    ]
+  },
+  {
+    "company": "KLA",
+    "provider": "workday",
+    "board": "Search",
+    "host": "kla.wd1.myworkdayjobs.com",
+    "verification": "public career URL located; API untested",
+    "aliases": [
+      "KLA Corporation",
+      "KLA-Tencor Corporation"
+    ]
+  },
+  {
+    "company": "KLA",
+    "provider": "workday",
+    "board": "ur",
+    "host": "kla.wd1.myworkdayjobs.com",
+    "verification": "public career URL located; API untested",
+    "aliases": [
+      "KLA Corporation",
+      "KLA-Tencor Corporation"
+    ]
+  },
+  {
+    "company": "ASML",
+    "provider": "workday",
+    "board": "asmlext1",
+    "host": "asml.wd3.myworkdayjobs.com",
+    "verification": "public career URL located; API untested",
+    "aliases": [
+      "ASML US LLC",
+      "ASML US LP"
+    ]
+  },
+  {
+    "company": "Intel",
+    "provider": "workday",
+    "board": "External",
+    "host": "intel.wd1.myworkdayjobs.com",
+    "verification": "public career URL located; API untested",
+    "aliases": [
+      "Intel Corporation"
+    ]
+  },
+  {
+    "company": "Micron",
+    "provider": "workday",
+    "board": "External",
+    "host": "micron.wd1.myworkdayjobs.com",
+    "verification": "public career URL located; API untested",
+    "aliases": [
+      "Micron Technology Inc"
+    ]
+  },
+  {
+    "company": "GlobalFoundries",
+    "provider": "workday",
+    "board": "External",
+    "host": "globalfoundries.wd1.myworkdayjobs.com",
+    "verification": "public career URL located; API untested",
+    "aliases": [
+      "GlobalFoundries US Inc",
+      "GlobalFoundries US 2 LLC"
+    ]
+  },
+  {
+    "company": "Entegris",
+    "provider": "workday",
+    "board": "EntegrisCareers",
+    "host": "entegris.wd1.myworkdayjobs.com",
+    "verification": "public career URL located; API untested",
+    "aliases": [
+      "Entegris Inc"
+    ]
+  },
+  {
+    "company": "Agilent",
+    "provider": "workday",
+    "board": "Agilent_Careers",
+    "host": "agilent.wd5.myworkdayjobs.com",
+    "verification": "public career URL located; API untested",
+    "aliases": [
+      "Agilent Technologies Inc"
+    ]
+  },
+  {
+    "company": "Agilent",
+    "provider": "workday",
+    "board": "Agilent_Student_Careers",
+    "host": "agilent.wd5.myworkdayjobs.com",
+    "verification": "public career URL located; API untested",
+    "aliases": [
+      "Agilent Technologies Inc"
+    ]
+  },
+  {
+    "company": "NVIDIA",
+    "provider": "workday",
+    "board": "NVIDIAExternalCareerSite",
+    "host": "nvidia.wd5.myworkdayjobs.com",
+    "verification": "public career URL located; API untested",
+    "aliases": [
+      "NVIDIA Corporation"
+    ]
+  },
+  {
+    "company": "Analog Devices",
+    "provider": "workday",
+    "board": "External",
+    "host": "analogdevices.wd1.myworkdayjobs.com",
+    "verification": "trial configuration; API untested",
+    "aliases": [
+      "Analog Devices Inc"
+    ]
+  },
+  {
+    "company": "Genentech",
+    "provider": "workday",
+    "board": "ROG-A2O-GENE",
+    "host": "roche.wd3.myworkdayjobs.com",
+    "verification": "trial configuration; API untested",
+    "aliases": [
+      "Genentech Inc"
+    ]
+  },
+  {
+    "company": "Roche",
+    "provider": "workday",
+    "board": "roche-ext",
+    "host": "roche.wd3.myworkdayjobs.com",
+    "verification": "trial configuration; API untested",
+    "aliases": []
+  },
+  {
+    "company": "Dow",
+    "provider": "workday",
+    "board": "ExternalCareers",
+    "host": "dow.wd1.myworkdayjobs.com",
+    "verification": "trial configuration; API untested",
+    "aliases": []
+  },
+  {
+    "company": "DuPont",
+    "provider": "workday",
+    "board": "External",
+    "host": "dupont.wd5.myworkdayjobs.com",
+    "verification": "trial configuration; API untested",
+    "aliases": []
+  },
+  {
+    "company": "3M",
+    "provider": "workday",
+    "board": "Search",
+    "host": "3m.wd1.myworkdayjobs.com",
+    "verification": "trial configuration; API untested",
+    "aliases": []
+  },
+  {
+    "company": "Boeing",
+    "provider": "workday",
+    "board": "EXTERNAL_CAREERS",
+    "host": "boeing.wd1.myworkdayjobs.com",
+    "verification": "trial configuration; API untested",
+    "aliases": []
+  },
+  {
+    "company": "RTX",
+    "provider": "workday",
+    "board": "RTX_External_Site",
+    "host": "rtx.wd5.myworkdayjobs.com",
+    "verification": "trial configuration; API untested",
+    "aliases": []
+  },
+  {
+    "company": "Northrop Grumman",
+    "provider": "workday",
+    "board": "Northrop_Grumman_External_Site",
+    "host": "ngc.wd1.myworkdayjobs.com",
+    "verification": "trial configuration; API untested",
+    "aliases": []
+  },
+  {
+    "company": "General Motors",
+    "provider": "workday",
+    "board": "Careers_GM",
+    "host": "generalmotors.wd5.myworkdayjobs.com",
+    "verification": "trial configuration; API untested",
+    "aliases": []
+  },
+  {
+    "company": "Ford",
+    "provider": "workday",
+    "board": "FordCareers",
+    "host": "ford.wd5.myworkdayjobs.com",
+    "verification": "trial configuration; API untested",
+    "aliases": []
+  },
+  {
+    "company": "Toyota",
+    "provider": "workday",
+    "board": "TMNA",
+    "host": "toyota.wd5.myworkdayjobs.com",
+    "verification": "trial configuration; API untested",
+    "aliases": []
+  },
+  {
+    "company": "Sandisk",
+    "provider": "workday",
+    "board": "Sandisk",
+    "host": "sandisk.wd1.myworkdayjobs.com",
+    "verification": "trial configuration; API untested",
+    "aliases": []
+  },
+  {
+    "company": "Western Digital",
+    "provider": "workday",
+    "board": "WD",
+    "host": "westerndigital.wd1.myworkdayjobs.com",
+    "verification": "trial configuration; API untested",
+    "aliases": []
+  },
+  {
+    "company": "Coherent",
+    "provider": "workday",
+    "board": "CoherentCareers",
+    "host": "coherent.wd1.myworkdayjobs.com",
+    "verification": "trial configuration; API untested",
+    "aliases": []
+  },
+  {
+    "company": "MKS Instruments",
+    "provider": "workday",
+    "board": "MKS",
+    "host": "mksinst.wd1.myworkdayjobs.com",
+    "verification": "trial configuration; API untested",
+    "aliases": []
+  },
+  {
+    "company": "Teradyne",
+    "provider": "workday",
+    "board": "External",
+    "host": "teradyne.wd1.myworkdayjobs.com",
+    "verification": "trial configuration; API untested",
+    "aliases": []
+  },
+  {
+    "company": "Air Products",
+    "provider": "workday",
+    "board": "AP0001",
+    "host": "airproducts.wd5.myworkdayjobs.com",
+    "verification": "trial configuration; API untested",
+    "aliases": []
+  },
+  {
+    "company": "Air Liquide",
+    "provider": "workday",
+    "board": "AirLiquideExternalCareer",
+    "host": "airliquidehr.wd3.myworkdayjobs.com",
+    "verification": "trial configuration; API untested",
+    "aliases": []
+  },
+  {
+    "company": "Eastman",
+    "provider": "workday",
+    "board": "External",
+    "host": "eastman.wd1.myworkdayjobs.com",
+    "verification": "trial configuration; API untested",
+    "aliases": []
+  },
+  {
+    "company": "Chemours",
+    "provider": "workday",
+    "board": "Chemours",
+    "host": "chemours.wd1.myworkdayjobs.com",
+    "verification": "trial configuration; API untested",
+    "aliases": []
+  },
+  {
+    "company": "Celanese",
+    "provider": "workday",
+    "board": "External",
+    "host": "celanese.wd1.myworkdayjobs.com",
+    "verification": "trial configuration; API untested",
+    "aliases": []
+  },
+  {
+    "company": "Syensqo",
+    "provider": "workday",
+    "board": "External",
+    "host": "syensqo.wd3.myworkdayjobs.com",
+    "verification": "trial configuration; API untested",
+    "aliases": []
+  },
+  {
+    "company": "Solvay",
+    "provider": "workday",
+    "board": "External",
+    "host": "solvay.wd3.myworkdayjobs.com",
+    "verification": "trial configuration; API untested",
+    "aliases": []
+  },
+  {
+    "company": "Evonik",
+    "provider": "workday",
+    "board": "Evonik_Careers",
+    "host": "evonik.wd3.myworkdayjobs.com",
+    "verification": "trial configuration; API untested",
+    "aliases": []
+  },
+  {
+    "company": "Huntsman",
+    "provider": "workday",
+    "board": "Huntsman",
+    "host": "huntsman.wd1.myworkdayjobs.com",
+    "verification": "trial configuration; API untested",
+    "aliases": []
+  },
+  {
+    "company": "PPG",
+    "provider": "workday",
+    "board": "PPG_Careers",
+    "host": "ppg.wd5.myworkdayjobs.com",
+    "verification": "trial configuration; API untested",
+    "aliases": []
+  },
+  {
+    "company": "Sherwin-Williams",
+    "provider": "workday",
+    "board": "Careers",
+    "host": "sherwin.wd1.myworkdayjobs.com",
+    "verification": "trial configuration; API untested",
+    "aliases": []
+  },
+  {
+    "company": "Ecolab",
+    "provider": "workday",
+    "board": "Ecolab_External",
+    "host": "ecolab.wd1.myworkdayjobs.com",
+    "verification": "trial configuration; API untested",
+    "aliases": []
+  },
+  {
+    "company": "Xylem",
+    "provider": "workday",
+    "board": "xylem-careers",
+    "host": "xylem.wd5.myworkdayjobs.com",
+    "verification": "trial configuration; API untested",
+    "aliases": []
+  },
+  {
+    "company": "Veolia",
+    "provider": "workday",
+    "board": "External",
+    "host": "veolia.wd3.myworkdayjobs.com",
+    "verification": "trial configuration; API untested",
+    "aliases": []
+  },
+  {
+    "company": "Baxter",
+    "provider": "workday",
+    "board": "Baxter",
+    "host": "baxter.wd1.myworkdayjobs.com",
+    "verification": "trial configuration; API untested",
+    "aliases": []
+  },
+  {
+    "company": "Abbott",
+    "provider": "workday",
+    "board": "abbottcareers",
+    "host": "abbott.wd5.myworkdayjobs.com",
+    "verification": "trial configuration; API untested",
+    "aliases": []
+  },
+  {
+    "company": "Medtronic",
+    "provider": "workday",
+    "board": "MedtronicCareers",
+    "host": "medtronic.wd1.myworkdayjobs.com",
+    "verification": "trial configuration; API untested",
+    "aliases": []
+  },
+  {
+    "company": "Boston Scientific",
+    "provider": "workday",
+    "board": "External",
+    "host": "bostonscientific.wd5.myworkdayjobs.com",
+    "verification": "trial configuration; API untested",
+    "aliases": []
+  },
+  {
+    "company": "Stryker",
+    "provider": "workday",
+    "board": "StrykerCareers",
+    "host": "stryker.wd1.myworkdayjobs.com",
+    "verification": "trial configuration; API untested",
+    "aliases": []
+  },
+  {
+    "company": "BD",
+    "provider": "workday",
+    "board": "EXTERNAL_CAREER_SITE_USA",
+    "host": "bdx.wd1.myworkdayjobs.com",
+    "verification": "trial configuration; API untested",
+    "aliases": []
+  },
+  {
+    "company": "Danaher",
+    "provider": "workday",
+    "board": "Danaher_Careers",
+    "host": "danaher.wd1.myworkdayjobs.com",
+    "verification": "trial configuration; API untested",
+    "aliases": []
+  },
+  {
+    "company": "Thermo Fisher Scientific",
+    "provider": "workday",
+    "board": "ThermoFisherCareers",
+    "host": "thermofisher.wd5.myworkdayjobs.com",
+    "verification": "trial configuration; API untested",
+    "aliases": []
+  },
+  {
+    "company": "Amgen",
+    "provider": "workday",
+    "board": "Careers",
+    "host": "amgen.wd1.myworkdayjobs.com",
+    "verification": "trial configuration; API untested",
+    "aliases": []
+  },
+  {
+    "company": "Gilead",
+    "provider": "workday",
+    "board": "gileadcareers",
+    "host": "gilead.wd1.myworkdayjobs.com",
+    "verification": "trial configuration; API untested",
+    "aliases": []
+  },
+  {
+    "company": "Pfizer",
+    "provider": "workday",
+    "board": "PfizerCareers",
+    "host": "pfizer.wd1.myworkdayjobs.com",
+    "verification": "trial configuration; API untested",
+    "aliases": []
+  },
+  {
+    "company": "Bristol Myers Squibb",
+    "provider": "workday",
+    "board": "BMS",
+    "host": "bristolmyerssquibb.wd5.myworkdayjobs.com",
+    "verification": "trial configuration; API untested",
+    "aliases": []
+  },
+  {
+    "company": "Merck",
+    "provider": "workday",
+    "board": "SearchJobs",
+    "host": "merck.wd5.myworkdayjobs.com",
+    "verification": "trial configuration; API untested",
+    "aliases": []
+  },
+  {
+    "company": "Vertex Pharmaceuticals",
+    "provider": "workday",
+    "board": "Vertex_Careers",
+    "host": "vrtx.wd5.myworkdayjobs.com",
+    "verification": "trial configuration; API untested",
+    "aliases": []
+  },
+  {
+    "company": "Moderna",
+    "provider": "workday",
+    "board": "M_tx",
+    "host": "modernatx.wd1.myworkdayjobs.com",
+    "verification": "trial configuration; API untested",
+    "aliases": []
+  },
+  {
+    "company": "Regeneron",
+    "provider": "workday",
+    "board": "Careers",
+    "host": "regeneron.wd5.myworkdayjobs.com",
+    "verification": "trial configuration; API untested",
+    "aliases": []
+  },
+  {
+    "company": "Biogen",
+    "provider": "workday",
+    "board": "External",
+    "host": "biogen.wd5.myworkdayjobs.com",
+    "verification": "trial configuration; API untested",
+    "aliases": []
+  },
+  {
+    "company": "Illumina",
+    "provider": "workday",
+    "board": "illumina-careers",
+    "host": "illumina.wd1.myworkdayjobs.com",
+    "verification": "trial configuration; API untested",
+    "aliases": []
+  },
+  {
+    "company": "Resilience",
+    "provider": "workday",
+    "board": "Resilience_Careers",
+    "host": "resilience.wd1.myworkdayjobs.com",
+    "verification": "trial configuration; API untested",
+    "aliases": []
+  },
+  {
+    "company": "Jacobs",
+    "provider": "workday",
+    "board": "External",
+    "host": "jacobs.wd1.myworkdayjobs.com",
+    "verification": "trial configuration; API untested",
+    "aliases": []
+  },
+  {
+    "company": "Stantec",
+    "provider": "workday",
+    "board": "External",
+    "host": "stantec.wd5.myworkdayjobs.com",
+    "verification": "trial configuration; API untested",
+    "aliases": []
+  },
+  {
+    "company": "WSP",
+    "provider": "workday",
+    "board": "External",
+    "host": "wsp.wd1.myworkdayjobs.com",
+    "verification": "trial configuration; API untested",
+    "aliases": []
+  },
+  {
+    "company": "AECOM",
+    "provider": "workday",
+    "board": "AECOM",
+    "host": "aecom.wd1.myworkdayjobs.com",
+    "verification": "trial configuration; API untested",
+    "aliases": []
+  },
+  {
+    "company": "Jabil",
+    "provider": "workday",
+    "board": "Jabil_Careers",
+    "host": "jabil.wd5.myworkdayjobs.com",
+    "verification": "trial configuration; API untested",
+    "aliases": []
+  },
+  {
+    "company": "Flex",
+    "provider": "workday",
+    "board": "Careers",
+    "host": "flextronics.wd1.myworkdayjobs.com",
+    "verification": "trial configuration; API untested",
+    "aliases": []
+  },
+  {
+    "company": "TE Connectivity",
+    "provider": "workday",
+    "board": "External",
+    "host": "te.wd5.myworkdayjobs.com",
+    "verification": "trial configuration; API untested",
+    "aliases": []
+  },
+  {
+    "company": "GE Vernova",
+    "provider": "workday",
+    "board": "Vernova_ExternalSite",
+    "host": "gevernova.wd5.myworkdayjobs.com",
+    "verification": "trial configuration; API untested",
+    "aliases": []
+  },
+  {
+    "company": "GE Aerospace",
+    "provider": "workday",
+    "board": "GE_ExternalSite",
+    "host": "geaerospace.wd5.myworkdayjobs.com",
+    "verification": "trial configuration; API untested",
+    "aliases": []
+  },
+  {
+    "company": "Eaton",
+    "provider": "workday",
+    "board": "External",
+    "host": "eaton.wd1.myworkdayjobs.com",
+    "verification": "trial configuration; API untested",
+    "aliases": []
+  },
+  {
+    "company": "Parker Hannifin",
+    "provider": "workday",
+    "board": "External",
+    "host": "parker.wd1.myworkdayjobs.com",
+    "verification": "trial configuration; API untested",
+    "aliases": []
+  },
+  {
+    "company": "Emerson",
+    "provider": "workday",
+    "board": "External",
+    "host": "emerson.wd1.myworkdayjobs.com",
+    "verification": "trial configuration; API untested",
+    "aliases": []
+  },
+  {
+    "company": "Carrier",
+    "provider": "workday",
+    "board": "jobs",
+    "host": "carrier.wd5.myworkdayjobs.com",
+    "verification": "trial configuration; API untested",
+    "aliases": []
+  },
+  {
+    "company": "Otis",
+    "provider": "workday",
+    "board": "REC_Ext_Gateway",
+    "host": "otis.wd5.myworkdayjobs.com",
+    "verification": "trial configuration; API untested",
+    "aliases": []
+  },
+  {
+    "company": "Caterpillar",
+    "provider": "workday",
+    "board": "CaterpillarCareers",
+    "host": "cat.wd5.myworkdayjobs.com",
+    "verification": "trial configuration; API untested",
+    "aliases": []
+  },
+  {
+    "company": "John Deere",
+    "provider": "workday",
+    "board": "External",
+    "host": "johndeere.wd5.myworkdayjobs.com",
+    "verification": "trial configuration; API untested",
+    "aliases": []
+  },
+  {
+    "company": "Cummins",
+    "provider": "workday",
+    "board": "External",
+    "host": "cummins.wd1.myworkdayjobs.com",
+    "verification": "trial configuration; API untested",
+    "aliases": []
+  },
+  {
+    "company": "Oshkosh",
+    "provider": "workday",
+    "board": "Oshkosh",
+    "host": "oshkoshcorporation.wd5.myworkdayjobs.com",
+    "verification": "trial configuration; API untested",
+    "aliases": []
+  },
+  {
+    "company": "Hubbell",
+    "provider": "workday",
+    "board": "External",
+    "host": "hubbell.wd5.myworkdayjobs.com",
+    "verification": "trial configuration; API untested",
+    "aliases": []
+  },
+  {
+    "company": "Donaldson",
+    "provider": "workday",
+    "board": "DonaldsonCareers",
+    "host": "donaldson.wd5.myworkdayjobs.com",
+    "verification": "trial configuration; API untested",
+    "aliases": []
+  },
+  {
+    "company": "S&C Electric",
+    "provider": "workday",
+    "board": "External",
+    "host": "sandc.wd1.myworkdayjobs.com",
+    "verification": "trial configuration; API untested",
+    "aliases": []
+  },
+  {
+    "company": "Rivian",
+    "provider": "greenhouse",
+    "board": "rivian",
+    "verification": "trial configuration; API untested",
+    "aliases": []
+  },
+  {
+    "company": "QuantumScape",
+    "provider": "greenhouse",
+    "board": "quantumscape",
+    "verification": "trial configuration; API untested",
+    "aliases": []
+  },
+  {
+    "company": "Amprius",
+    "provider": "greenhouse",
+    "board": "amprius",
+    "verification": "trial configuration; API untested",
+    "aliases": []
+  },
+  {
+    "company": "Enovix",
+    "provider": "greenhouse",
+    "board": "enovix",
+    "verification": "trial configuration; API untested",
+    "aliases": []
+  },
+  {
+    "company": "Group14 Technologies",
+    "provider": "greenhouse",
+    "board": "group14technologies",
+    "verification": "trial configuration; API untested",
+    "aliases": []
+  },
+  {
+    "company": "Fervo Energy",
+    "provider": "lever",
+    "board": "fervoenergy",
+    "verification": "trial configuration; API untested",
+    "aliases": []
+  },
+  {
+    "company": "Commonwealth Fusion Systems",
+    "provider": "lever",
+    "board": "cfsenergy",
+    "verification": "trial configuration; API untested",
+    "aliases": []
+  },
+  {
+    "company": "Helion Energy",
+    "provider": "greenhouse",
+    "board": "helionenergy",
+    "verification": "trial configuration; API untested",
+    "aliases": []
+  },
+  {
+    "company": "Zap Energy",
+    "provider": "greenhouse",
+    "board": "zapenergy",
+    "verification": "trial configuration; API untested",
+    "aliases": []
+  },
+  {
+    "company": "Kairos Power",
+    "provider": "greenhouse",
+    "board": "kairospower",
+    "verification": "trial configuration; API untested",
+    "aliases": []
+  },
+  {
+    "company": "Oklo",
+    "provider": "greenhouse",
+    "board": "oklo",
+    "verification": "trial configuration; API untested",
+    "aliases": []
+  },
+  {
+    "company": "Radiant",
+    "provider": "ashby",
+    "board": "radiant",
+    "verification": "trial configuration; API untested",
+    "aliases": []
+  },
+  {
+    "company": "Antora Energy",
+    "provider": "greenhouse",
+    "board": "antoraenergy",
+    "verification": "trial configuration; API untested",
+    "aliases": []
+  },
+  {
+    "company": "Rondo Energy",
+    "provider": "greenhouse",
+    "board": "rondoenergy",
+    "verification": "trial configuration; API untested",
+    "aliases": []
+  },
+  {
+    "company": "Sublime Systems",
+    "provider": "greenhouse",
+    "board": "sublimesystems",
+    "verification": "trial configuration; API untested",
+    "aliases": []
+  },
+  {
+    "company": "Brimstone",
+    "provider": "ashby",
+    "board": "brimstone",
+    "verification": "trial configuration; API untested",
+    "aliases": []
+  },
+  {
+    "company": "Twelve",
+    "provider": "greenhouse",
+    "board": "twelve",
+    "verification": "trial configuration; API untested",
+    "aliases": []
+  },
+  {
+    "company": "Heirloom",
+    "provider": "ashby",
+    "board": "heirloom",
+    "verification": "trial configuration; API untested",
+    "aliases": []
+  },
+  {
+    "company": "CarbonCapture",
+    "provider": "greenhouse",
+    "board": "carboncapture",
+    "verification": "trial configuration; API untested",
+    "aliases": []
+  },
+  {
+    "company": "Charm Industrial",
+    "provider": "lever",
+    "board": "charmindustrial",
+    "verification": "trial configuration; API untested",
+    "aliases": []
+  },
+  {
+    "company": "Electric Hydrogen",
+    "provider": "greenhouse",
+    "board": "electrichydrogen",
+    "verification": "trial configuration; API untested",
+    "aliases": []
+  },
+  {
+    "company": "H2Pro",
+    "provider": "greenhouse",
+    "board": "h2pro",
+    "verification": "trial configuration; API untested",
+    "aliases": []
+  },
+  {
+    "company": "Mitra Chem",
+    "provider": "lever",
+    "board": "mitrachem",
+    "verification": "trial configuration; API untested",
+    "aliases": []
+  },
+  {
+    "company": "Our Next Energy",
+    "provider": "greenhouse",
+    "board": "our-next-energy",
+    "verification": "trial configuration; API untested",
+    "aliases": []
+  },
+  {
+    "company": "Apex Clean Energy",
+    "provider": "greenhouse",
+    "board": "apexcleanenergy",
+    "verification": "trial configuration; API untested",
+    "aliases": []
+  },
+  {
+    "company": "Joby Aviation",
+    "provider": "greenhouse",
+    "board": "jobyaviation",
+    "verification": "trial configuration; API untested",
+    "aliases": []
+  },
+  {
+    "company": "Archer Aviation",
+    "provider": "greenhouse",
+    "board": "archer",
+    "verification": "trial configuration; API untested",
+    "aliases": []
+  },
+  {
+    "company": "Anduril",
+    "provider": "greenhouse",
+    "board": "andurilindustries",
+    "verification": "trial configuration; API untested",
+    "aliases": []
+  },
+  {
+    "company": "Relativity Space",
+    "provider": "greenhouse",
+    "board": "relativity",
+    "verification": "trial configuration; API untested",
+    "aliases": []
+  },
+  {
+    "company": "Rocket Lab",
+    "provider": "greenhouse",
+    "board": "rocketlab",
+    "verification": "trial configuration; API untested",
+    "aliases": []
+  },
+  {
+    "company": "SpaceX",
+    "provider": "greenhouse",
+    "board": "spacex",
+    "verification": "trial configuration; API untested",
+    "aliases": []
+  },
+  {
+    "company": "Varda Space Industries",
+    "provider": "greenhouse",
+    "board": "vardaspace",
+    "verification": "trial configuration; API untested",
+    "aliases": []
+  },
+  {
+    "company": "Astranis",
+    "provider": "greenhouse",
+    "board": "astranis",
+    "verification": "trial configuration; API untested",
+    "aliases": []
+  },
+  {
+    "company": "Axiom Space",
+    "provider": "greenhouse",
+    "board": "axiomspace",
+    "verification": "trial configuration; API untested",
+    "aliases": []
+  },
+  {
+    "company": "Saronic",
+    "provider": "lever",
+    "board": "saronic",
+    "verification": "trial configuration; API untested",
+    "aliases": []
+  },
+  {
+    "company": "Shield AI",
+    "provider": "lever",
+    "board": "shieldai",
+    "verification": "trial configuration; API untested",
+    "aliases": []
+  },
+  {
+    "company": "Figure AI",
+    "provider": "greenhouse",
+    "board": "figureai",
+    "verification": "trial configuration; API untested",
+    "aliases": []
+  },
+  {
+    "company": "Applied Intuition",
+    "provider": "greenhouse",
+    "board": "appliedintuition",
+    "verification": "trial configuration; API untested",
+    "aliases": []
+  },
+  {
+    "company": "Aeva",
+    "provider": "lever",
+    "board": "aeva",
+    "verification": "trial configuration; API untested",
+    "aliases": []
+  },
+  {
+    "company": "Luminar",
+    "provider": "greenhouse",
+    "board": "luminartech",
+    "verification": "trial configuration; API untested",
+    "aliases": []
+  },
+  {
+    "company": "Lightmatter",
+    "provider": "ashby",
+    "board": "lightmatter",
+    "verification": "trial configuration; API untested",
+    "aliases": []
+  },
+  {
+    "company": "Lightelligence",
+    "provider": "greenhouse",
+    "board": "lightelligence",
+    "verification": "trial configuration; API untested",
+    "aliases": []
+  },
+  {
+    "company": "Ayar Labs",
+    "provider": "greenhouse",
+    "board": "ayarlabs",
+    "verification": "trial configuration; API untested",
+    "aliases": []
+  },
+  {
+    "company": "Celestial AI",
+    "provider": "greenhouse",
+    "board": "celestialai",
+    "verification": "trial configuration; API untested",
+    "aliases": []
+  },
+  {
+    "company": "PsiQuantum",
+    "provider": "greenhouse",
+    "board": "psiquantum",
+    "verification": "trial configuration; API untested",
+    "aliases": []
+  },
+  {
+    "company": "IonQ",
+    "provider": "greenhouse",
+    "board": "ionq",
+    "verification": "trial configuration; API untested",
+    "aliases": []
+  },
+  {
+    "company": "Rigetti Computing",
+    "provider": "lever",
+    "board": "rigetti",
+    "verification": "trial configuration; API untested",
+    "aliases": []
+  },
+  {
+    "company": "Atom Computing",
+    "provider": "lever",
+    "board": "atom-computing",
+    "verification": "trial configuration; API untested",
+    "aliases": []
+  },
+  {
+    "company": "QuEra Computing",
+    "provider": "greenhouse",
+    "board": "queracomputing",
+    "verification": "trial configuration; API untested",
+    "aliases": []
+  },
+  {
+    "company": "Cerebras Systems",
+    "provider": "greenhouse",
+    "board": "cerebrassystems",
+    "verification": "trial configuration; API untested",
+    "aliases": []
+  },
+  {
+    "company": "Groq",
+    "provider": "greenhouse",
+    "board": "groq",
+    "verification": "trial configuration; API untested",
+    "aliases": []
+  },
+  {
+    "company": "SambaNova Systems",
+    "provider": "greenhouse",
+    "board": "sambanovasystems",
+    "verification": "trial configuration; API untested",
+    "aliases": []
+  },
+  {
+    "company": "Enphase Energy",
+    "provider": "greenhouse",
+    "board": "enphaseenergy",
+    "verification": "trial configuration; API untested",
+    "aliases": []
+  },
+  {
+    "company": "Nuro",
+    "provider": "greenhouse",
+    "board": "nuro",
+    "verification": "trial configuration; API untested",
+    "aliases": []
+  },
+  {
+    "company": "Zipline",
+    "provider": "greenhouse",
+    "board": "zipline",
+    "verification": "trial configuration; API untested",
+    "aliases": []
+  },
+  {
+    "company": "LanzaTech",
+    "provider": "greenhouse",
+    "board": "lanzatech",
+    "verification": "trial configuration; API untested",
+    "aliases": []
+  },
+  {
+    "company": "Ginkgo Bioworks",
+    "provider": "greenhouse",
+    "board": "ginkgobioworks",
+    "verification": "trial configuration; API untested",
+    "aliases": []
+  },
+  {
+    "company": "Twist Bioscience",
+    "provider": "greenhouse",
+    "board": "twistbioscience",
+    "verification": "trial configuration; API untested",
+    "aliases": []
+  },
+  {
+    "company": "10x Genomics",
+    "provider": "greenhouse",
+    "board": "10xgenomics",
+    "verification": "trial configuration; API untested",
+    "aliases": []
+  },
+  {
+    "company": "Recursion",
+    "provider": "greenhouse",
+    "board": "recursionpharmaceuticals",
+    "verification": "trial configuration; API untested",
+    "aliases": []
+  },
+  {
+    "company": "Insitro",
+    "provider": "greenhouse",
+    "board": "insitro",
+    "verification": "trial configuration; API untested",
+    "aliases": []
+  },
+  {
+    "company": "Benchling",
+    "provider": "greenhouse",
+    "board": "benchling",
+    "verification": "trial configuration; API untested",
+    "aliases": []
+  },
+  {
+    "company": "Lam Research",
+    "provider": "manual",
+    "url": "https://careers.lamresearch.com/",
+    "verification": "manual career link; not collected",
+    "aliases": [
+      "Lam Research Corporation"
+    ]
+  },
+  {
+    "company": "Tesla",
+    "provider": "manual",
+    "url": "https://www.tesla.com/careers/search/",
+    "verification": "manual career link; not collected",
+    "aliases": [
+      "Tesla Inc"
+    ]
+  },
+  {
+    "company": "Tokyo Electron",
+    "provider": "manual",
+    "url": "https://www.tel.com/careers/",
+    "verification": "manual career link; not collected",
+    "aliases": []
+  },
+  {
+    "company": "ASM",
+    "provider": "manual",
+    "url": "https://www.asm.com/careers/",
+    "verification": "manual career link; not collected",
+    "aliases": []
+  },
+  {
+    "company": "TSMC",
+    "provider": "manual",
+    "url": "https://careers.tsmc.com/",
+    "verification": "manual career link; not collected",
+    "aliases": []
+  },
+  {
+    "company": "Samsung Semiconductor",
+    "provider": "manual",
+    "url": "https://semiconductor.samsung.com/us/careers/",
+    "verification": "manual career link; not collected",
+    "aliases": []
+  },
+  {
+    "company": "Texas Instruments",
+    "provider": "manual",
+    "url": "https://careers.ti.com/",
+    "verification": "manual career link; not collected",
+    "aliases": []
+  },
+  {
+    "company": "BASF",
+    "provider": "manual",
+    "url": "https://www.basf.com/global/en/careers",
+    "verification": "manual career link; not collected",
+    "aliases": []
+  },
+  {
+    "company": "Corning",
+    "provider": "manual",
+    "url": "https://www.corning.com/worldwide/en/careers.html",
+    "verification": "manual career link; not collected",
+    "aliases": []
+  },
+  {
+    "company": "Apple",
+    "provider": "manual",
+    "url": "https://jobs.apple.com/",
+    "verification": "manual career link; not collected",
+    "aliases": []
+  },
+  {
+    "company": "Honeywell",
+    "provider": "manual",
+    "url": "https://careers.honeywell.com/",
+    "verification": "manual career link; not collected",
+    "aliases": []
+  },
+  {
+    "company": "Linde",
+    "provider": "manual",
+    "url": "https://www.linde.com/careers",
+    "verification": "manual career link; not collected",
+    "aliases": []
+  },
+  {
+    "company": "Axcelis",
+    "provider": "manual",
+    "url": "https://www.axcelis.com/careers/",
+    "verification": "manual career link; not collected",
+    "aliases": []
+  },
+  {
+    "company": "Onto Innovation",
+    "provider": "manual",
+    "url": "https://ontoinnovation.com/careers/",
+    "verification": "manual career link; not collected",
+    "aliases": []
+  },
+  {
+    "company": "Panasonic Energy",
+    "provider": "manual",
+    "url": "https://www.panasonic.com/global/energy/career.html",
+    "verification": "manual career link; not collected",
+    "aliases": []
   }
 ]
