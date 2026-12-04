@@ -21,19 +21,9 @@ jobs:
         with:
           python-version: '3.12'
       - run: python -m unittest discover -v
-      - name: Restore historical LCA summary
-        uses: actions/cache@v4
-        id: lca-cache
-        with:
-          path: data/lca_summary.json
-          key: lca-fy2025-q4-v3-${{ hashFiles('sources.json') }}
-      - name: Read official DOL historical LCA file
-        if: steps.lca-cache.outputs.cache-hit != 'true'
-        continue-on-error: true
-        timeout-minutes: 20
+      - name: Validate local historical LCA summary
         run: |
-          python -m pip install openpyxl==3.1.5
-          python tracker.py --refresh-lca
+          python -c "import json; from pathlib import Path; d=json.loads(Path('data/lca_summary.json').read_text()); assert d['rows_checked'] > 1000 and isinstance(d['counts'],dict) and d['counts']; print('DOL rows scanned:',d['rows_checked'],'matched companies:',len(d['counts']))"
       - run: python tracker.py
       - name: Save deduplication history
         run: |
@@ -58,4 +48,3 @@ jobs:
       - name: Deploy dashboard
         id: deployment
         uses: actions/deploy-pages@v4
-
