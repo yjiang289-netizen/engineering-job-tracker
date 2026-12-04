@@ -1,5 +1,6 @@
 """Read public job feeds; never submit applications. Python 3.11+, no dependencies."""
-import csv, html, json, re, time, sys
+import csv, html, json, re, time, sys, threading
+from email.utils import parsedate_to_datetime
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from datetime import datetime, timezone, timedelta
 from zoneinfo import ZoneInfo
@@ -52,9 +53,51 @@ def plain(s):
     s=html.unescape(str(s or '')); s=re.sub(r'<[^>]+>', ' ',s)
     return re.sub(r'\s+',' ',html.unescape(s)).strip()
 
-def get(url, payload=None):
-    req=Request(url,data=json.dumps(payload).encode() if payload is not None else None,headers={'User-Agent':'EngineeringJobTracker/1.0','Accept':'application/json','Content-Type':'application/json'})
+# Workday requests are serialized across all companies. No proxy or access bypass.
+WD_LOCK=threading.Lock()
+WD_LAST=0.0
+WD_STOP=''
+WD_STARTED=None
+WD_INTERVAL=1.0
+WD_BUDGET_SECONDS=25*60
+WD_MAX_WAIT=90
+
+class WorkdayDeferred(Exception):
+    pass
+
+def retry_delay(value, now=None):
+    if not value: return 60.0
+    try: return max(1.0, float(value))
+    except (ValueError, TypeError):
+        try:
+            d=parsedate_to_datetime(value)
+            return max(1.0,(d-(now or datetime.now(timezone.utc))).total_seconds())
+        except (ValueError, TypeError, OverflowError): return 60.0
+
+def _get_once(url,payload=None):
+    req=Request(url,data=json.dumps(payload).encode() if payload is not None else None,headers={'User-Agent':'EngineeringJobTracker/3.1','Accept':'application/json','Content-Type':'application/json'})
     with urlopen(req,timeout=20) as r: return json.load(r)
+
+def get(url, payload=None):
+    global WD_LAST, WD_STOP, WD_STARTED
+    if not (urlparse(url).hostname or '').endswith('.myworkdayjobs.com'):
+        return _get_once(url,payload)
+    with WD_LOCK:
+        if WD_STARTED is None: WD_STARTED=time.monotonic()
+        for attempt in range(2):
+            if WD_STOP: raise WorkdayDeferred(WD_STOP)
+            if time.monotonic()-WD_STARTED>=WD_BUDGET_SECONDS:
+                WD_STOP='Workday daily request time budget reached; deferred'; raise WorkdayDeferred(WD_STOP)
+            time.sleep(max(0, WD_INTERVAL-(time.monotonic()-WD_LAST)))
+            try: return _get_once(url,payload)
+            except HTTPError as exc:
+                if exc.code!=429: raise
+                delay=retry_delay(exc.headers.get('Retry-After') if exc.headers else None)
+                if attempt or delay>WD_MAX_WAIT or time.monotonic()-WD_STARTED+delay>=WD_BUDGET_SECONDS:
+                    WD_STOP='Workday 429: further requests deferred for this run (server rate limit)'; raise WorkdayDeferred(WD_STOP) from exc
+                print(f'Workday 429: honoring Retry-After / backoff of {delay:.0f}s',flush=True)
+                time.sleep(delay)
+            finally: WD_LAST=time.monotonic()
 
 def fetch(src):
     if src['provider']=='workday': return fetch_workday(src)
@@ -98,8 +141,8 @@ def classify(j):
 
 # Workday uses a public read-only career-search POST, not application submission.
 # Safety bounds: stop on partial scans and preserve old records for that source.
-MAX_LIST=2400
-MAX_DETAILS=100
+MAX_LIST=240
+MAX_DETAILS=20
 class PartialFeed(Exception):
     pass
 
@@ -113,8 +156,13 @@ def fetch_workday(src):
     public=f'https://{host}/{quote(board,safe="")}'
     candidates=[]; offset=0; total=None; partial=False; seen=set()
     while offset<MAX_LIST:
-        data=get(base+'/jobs',{'appliedFacets':{},'limit':20,'offset':offset,'searchText':''})
+        try:
+            data=get(base+'/jobs',{'appliedFacets':{},'limit':20,'offset':offset,'searchText':''})
+        except Exception:
+            if not offset: raise
+            partial=True; break
         batch=data['jobPostings']; total=int(data['total'])
+        if total<offset+len(batch): partial=True; total=max(total,offset+len(batch))
         if not batch:
             if offset<total: partial=True
             break
@@ -141,7 +189,7 @@ def fetch_workday(src):
         except Exception as exc:
             partial=True; failures+=1
             if failures<=2: print(f"{src['company']} detail: {type(exc).__name__}: {str(exc)[:100]}")
-            if failures>=5: break
+            if isinstance(exc,WorkdayDeferred) or failures>=3: break
         time.sleep(.12)
     if candidates and not result and failures: raise PartialFeed('All attempted details failed')
     return result,partial,f'list {offset}/{total}; detail {len(result)}/{len(candidates)}; errors {failures}'
@@ -317,8 +365,10 @@ def main():
         if src['provider']=='manual':manual.append(src);continue
         groups.setdefault(src['company'],[]).append(src)
     rows=[];reports=[];complete=set();any_ok=set();observed=set()
-    with ThreadPoolExecutor(max_workers=8) as pool:
-        futures={pool.submit(process_company,c,b,hist,today,now,lca):c for c,b in groups.items()}
+    priority=['Applied Materials','KLA','ASML','Micron','Intel','Agilent','Entegris','NVIDIA','GlobalFoundries','Analog Devices','DuPont','Dow','Genentech']
+    order=sorted(groups,key=lambda c:(any(x['provider']=='workday' for x in groups[c]),priority.index(c) if c in priority else len(priority)))
+    with ThreadPoolExecutor(max_workers=4) as pool:
+        futures={pool.submit(process_company,c,groups[c],hist,today,now,lca):c for c in order}
         for f in as_completed(futures):
             c=futures[f];r,full,ok,report,seen=f.result();rows.extend(r);reports.extend(report);observed.update(seen)
             if full:complete.add(c)
@@ -335,7 +385,7 @@ def main():
     config_map={(x['company'],x.get('board')):x.get('verification','') for x in sources}
     for r in reports:r['configuration']=config_map.get((r['company'],r['board']),'')
     reports.sort(key=lambda x:(x['company'],x['board']))
-    payload={'version':'3.0','updated':now,'successful':sorted(complete),'partial':sorted(any_ok-complete),'errors':[r['company']+': '+r['detail'] for r in reports if r['status']=='error'],'source_reports':reports,'configured_companies':len(groups),'manual':manual,'lca_period':lca.get('period',''),'lca_rows_checked':lca.get('rows_checked',0),'jobs':rows}
+    payload={'version':'3.1','updated':now,'successful':sorted(complete),'partial':sorted(any_ok-complete),'errors':[r['company']+': '+r['detail'] for r in reports if r['status']=='error'],'source_reports':reports,'configured_companies':len(groups),'manual':manual,'lca_period':lca.get('period',''),'lca_rows_checked':lca.get('rows_checked',0),'jobs':rows}
     (ROOT/'site').mkdir(exist_ok=True)
     (ROOT/'site/jobs.json').write_text(json.dumps(payload,ensure_ascii=False,indent=2))
     tmp=path.with_suffix('.tmp');tmp.write_text(json.dumps(hist,ensure_ascii=False,indent=2,sort_keys=True));tmp.replace(path)
@@ -348,3 +398,4 @@ def main():
 if __name__=='__main__':
     if '--refresh-lca' in sys.argv:refresh_lca()
     else:main()
+
