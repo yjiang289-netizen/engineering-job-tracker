@@ -1,0 +1,14 @@
+[
+ {"company":"Redwood Materials","provider":"greenhouse","board":"redwoodmaterials"},
+ {"company":"Sila","provider":"greenhouse","board":"silananotechnologies"},
+ {"company":"Form Energy","provider":"ashby","board":"formenergy"},
+ {"company":"Mainspring Energy","provider":"lever","board":"mainspringenergy"},
+ {"company":"Harbinger Motors","provider":"greenhouse","board":"harbingermotors"},
+ {"company":"Neuralink","provider":"greenhouse","board":"neuralink"},
+ {"company":"Nordic Naturals","provider":"greenhouse","board":"nordicnaturals"},
+ {"company":"T1 Energy","provider":"ashby","board":"t1energy"},
+ {"company":"Atum Works","provider":"ashby","board":"AtumWorks"},
+ {"company":"Stone Power","provider":"ashby","board":"stonepower"},
+ {"company":"Lumilens","provider":"ashby","board":"lumilens"},
+ {"company":"Neurophos","provider":"ashby","board":"neurophos"}
+]
