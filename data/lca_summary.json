@@ -1,0 +1,457 @@
+{
+  "counts": {
+    "10x Genomics": {
+      "count": 6,
+      "names": [
+        "10x Genomics, Inc."
+      ]
+    },
+    "3M": {
+      "count": 4,
+      "names": [
+        "3M Company"
+      ]
+    },
+    "AECOM": {
+      "count": 1,
+      "names": [
+        "AECOM"
+      ]
+    },
+    "ASML": {
+      "count": 49,
+      "names": [
+        "ASML US, LP",
+        "ASML US, LLC"
+      ]
+    },
+    "Aeva": {
+      "count": 3,
+      "names": [
+        "Aeva, Inc."
+      ]
+    },
+    "Agilent": {
+      "count": 10,
+      "names": [
+        "AGILENT TECHNOLOGIES, INC."
+      ]
+    },
+    "Amgen": {
+      "count": 65,
+      "names": [
+        "Amgen Inc."
+      ]
+    },
+    "Analog Devices": {
+      "count": 53,
+      "names": [
+        "Analog Devices, Inc."
+      ]
+    },
+    "Apple": {
+      "count": 1457,
+      "names": [
+        "Apple Inc."
+      ]
+    },
+    "Applied Intuition": {
+      "count": 24,
+      "names": [
+        "Applied Intuition, Inc."
+      ]
+    },
+    "Applied Materials": {
+      "count": 53,
+      "names": [
+        "Applied Materials, Inc",
+        "Applied Materials, Inc."
+      ]
+    },
+    "Archer Aviation": {
+      "count": 13,
+      "names": [
+        "Archer Aviation Inc."
+      ]
+    },
+    "Ayar Labs": {
+      "count": 2,
+      "names": [
+        "Ayar Labs, Inc."
+      ]
+    },
+    "BASF": {
+      "count": 3,
+      "names": [
+        "BASF Corporation"
+      ]
+    },
+    "Benchling": {
+      "count": 2,
+      "names": [
+        "Benchling, Inc."
+      ]
+    },
+    "Biogen": {
+      "count": 18,
+      "names": [
+        "Biogen Inc."
+      ]
+    },
+    "Boston Scientific": {
+      "count": 24,
+      "names": [
+        "Boston Scientific Corporation"
+      ]
+    },
+    "Bristol Myers Squibb": {
+      "count": 33,
+      "names": [
+        "Bristol-Myers Squibb Company"
+      ]
+    },
+    "Carrier": {
+      "count": 2,
+      "names": [
+        "Carrier Corporation"
+      ]
+    },
+    "Caterpillar": {
+      "count": 84,
+      "names": [
+        "CATERPILLAR INC.",
+        "Caterpillar Inc.",
+        "Caterpillar Inc"
+      ]
+    },
+    "Celanese": {
+      "count": 5,
+      "names": [
+        "Celanese Corporation"
+      ]
+    },
+    "Cerebras Systems": {
+      "count": 7,
+      "names": [
+        "CEREBRAS SYSTEMS INC."
+      ]
+    },
+    "Coherent": {
+      "count": 4,
+      "names": [
+        "Coherent Corp."
+      ]
+    },
+    "Corning": {
+      "count": 10,
+      "names": [
+        "Corning Incorporated"
+      ]
+    },
+    "Cummins": {
+      "count": 166,
+      "names": [
+        "Cummins Inc."
+      ]
+    },
+    "Danaher": {
+      "count": 3,
+      "names": [
+        "DANAHER CORPORATION "
+      ]
+    },
+    "Eaton": {
+      "count": 39,
+      "names": [
+        "Eaton Corporation"
+      ]
+    },
+    "Electric Hydrogen": {
+      "count": 6,
+      "names": [
+        "Electric Hydrogen Co"
+      ]
+    },
+    "Enphase Energy": {
+      "count": 5,
+      "names": [
+        "Enphase Energy, Inc."
+      ]
+    },
+    "Entegris": {
+      "count": 7,
+      "names": [
+        "Entegris, Inc. "
+      ]
+    },
+    "Evonik": {
+      "count": 3,
+      "names": [
+        "EVONIK CORPORATION"
+      ]
+    },
+    "Figure AI": {
+      "count": 1,
+      "names": [
+        "FIGURE AI INC. "
+      ]
+    },
+    "Genentech": {
+      "count": 25,
+      "names": [
+        "Genentech, Inc."
+      ]
+    },
+    "General Motors": {
+      "count": 186,
+      "names": [
+        "General Motors"
+      ]
+    },
+    "Groq": {
+      "count": 16,
+      "names": [
+        "Groq, Inc."
+      ]
+    },
+    "Harbinger Motors": {
+      "count": 4,
+      "names": [
+        "Harbinger Motors Inc."
+      ]
+    },
+    "Illumina": {
+      "count": 19,
+      "names": [
+        "Illumina, Inc."
+      ]
+    },
+    "Insitro": {
+      "count": 1,
+      "names": [
+        "Insitro, Inc."
+      ]
+    },
+    "Intel": {
+      "count": 281,
+      "names": [
+        "Intel Corporation "
+      ]
+    },
+    "Jabil": {
+      "count": 13,
+      "names": [
+        "Jabil Inc."
+      ]
+    },
+    "Jacobs": {
+      "count": 1,
+      "names": [
+        "Jacobs Corporation"
+      ]
+    },
+    "KLA": {
+      "count": 42,
+      "names": [
+        "KLA Corporation"
+      ]
+    },
+    "Lam Research": {
+      "count": 21,
+      "names": [
+        "Lam Research Corporation "
+      ]
+    },
+    "LanzaTech": {
+      "count": 1,
+      "names": [
+        "LanzaTech Inc."
+      ]
+    },
+    "Lightmatter": {
+      "count": 6,
+      "names": [
+        "Lightmatter, Inc."
+      ]
+    },
+    "Linde": {
+      "count": 2,
+      "names": [
+        "Linde Inc."
+      ]
+    },
+    "Lucid Motors": {
+      "count": 138,
+      "names": [
+        "Lucid USA, Inc."
+      ]
+    },
+    "Mainspring Energy": {
+      "count": 5,
+      "names": [
+        "Mainspring Energy, Inc."
+      ]
+    },
+    "Medtronic": {
+      "count": 57,
+      "names": [
+        "Medtronic, Inc.",
+        "Medtronic, Inc. "
+      ]
+    },
+    "Micron": {
+      "count": 77,
+      "names": [
+        "Micron Technology, Inc."
+      ]
+    },
+    "NVIDIA": {
+      "count": 458,
+      "names": [
+        "NVIDIA Corporation"
+      ]
+    },
+    "Neuralink": {
+      "count": 4,
+      "names": [
+        "Neuralink Corp.",
+        "Neuralink Corporation"
+      ]
+    },
+    "Nuro": {
+      "count": 8,
+      "names": [
+        "Nuro, Inc"
+      ]
+    },
+    "Onto Innovation": {
+      "count": 2,
+      "names": [
+        "Onto Innovation, Inc."
+      ]
+    },
+    "Parker Hannifin": {
+      "count": 7,
+      "names": [
+        "Parker Hannifin Corporation"
+      ]
+    },
+    "Pfizer": {
+      "count": 7,
+      "names": [
+        "PFIZER INC.",
+        "Pfizer Inc."
+      ]
+    },
+    "QuEra Computing": {
+      "count": 2,
+      "names": [
+        "QuEra Computing Inc.",
+        "QuEra Computing Incorporated"
+      ]
+    },
+    "RTX": {
+      "count": 6,
+      "names": [
+        "RTX Corporation"
+      ]
+    },
+    "Recursion": {
+      "count": 1,
+      "names": [
+        "Recursion Co."
+      ]
+    },
+    "Redwood Materials": {
+      "count": 12,
+      "names": [
+        "REDWOOD MATERIALS, INC."
+      ]
+    },
+    "Rivian": {
+      "count": 6,
+      "names": [
+        "RIVIAN, LLC",
+        "Rivian LLC",
+        "Rivian, LLC"
+      ]
+    },
+    "S&C Electric": {
+      "count": 3,
+      "names": [
+        "S&C ELECTRIC COMPANY"
+      ]
+    },
+    "Samsung Semiconductor": {
+      "count": 24,
+      "names": [
+        "Samsung Semiconductor, Inc."
+      ]
+    },
+    "Shield AI": {
+      "count": 1,
+      "names": [
+        "Shield AI, Inc."
+      ]
+    },
+    "Sila": {
+      "count": 3,
+      "names": [
+        "Sila Nanotechnologies, Inc."
+      ]
+    },
+    "Stryker": {
+      "count": 23,
+      "names": [
+        "Stryker Corporation"
+      ]
+    },
+    "TE Connectivity": {
+      "count": 18,
+      "names": [
+        "TE Connectivity Corporation"
+      ]
+    },
+    "Teradyne": {
+      "count": 4,
+      "names": [
+        "Teradyne, Inc."
+      ]
+    },
+    "Tesla": {
+      "count": 291,
+      "names": [
+        "Tesla, Inc."
+      ]
+    },
+    "Texas Instruments": {
+      "count": 18,
+      "names": [
+        "Texas Instruments Incorporated"
+      ]
+    },
+    "Thermo Fisher Scientific": {
+      "count": 83,
+      "names": [
+        "Thermo Fisher Scientific, Inc. ",
+        "Thermo Fisher Scientific Inc.",
+        "Thermo Fisher Scientific Inc. "
+      ]
+    },
+    "Twist Bioscience": {
+      "count": 4,
+      "names": [
+        "Twist Bioscience Corporation"
+      ]
+    },
+    "Vertex Pharmaceuticals": {
+      "count": 36,
+      "names": [
+        "Vertex Pharmaceuticals Incorporated"
+      ]
+    }
+  },
+  "period": "FY2025 Q4 cumulative",
+  "rows_checked": 563689,
+  "source": "https://www.dol.gov/sites/dolgov/files/ETA/oflc/pdfs/LCA_Disclosure_Data_FY2025_Q4.xlsx"
+}
