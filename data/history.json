@@ -300,7 +300,7 @@
     "skills": "",
     "stale": false,
     "title": "2027 Manufacturing Engineer Intern",
-    "updated": "2026-12-11",
+    "updated": "2026-12-16",
     "url": "https://boards.greenhouse.io/andurilindustries/jobs/5153218007?gh_jid=5153218007",
     "visa": "Unknown",
     "visa_evidence": ""
@@ -1427,6 +1427,40 @@
     "visa": "Manual visa review",
     "visa_evidence": ""
   },
+  "Anduril|5296461007": {
+    "active": true,
+    "california": true,
+    "company": "Anduril",
+    "deadline": "",
+    "experience": "Not detected — verify",
+    "first_seen": "2026-12-16",
+    "first_seen_at": "2026-12-16T21:41:21+00:00",
+    "graduation": "目标毕业 2027-12；未确认毕业条件",
+    "graduation_status": "review",
+    "key": "Anduril|5296461007",
+    "kind": "Internship",
+    "last_seen": "2026-12-16",
+    "lca_count": null,
+    "lca_names": "",
+    "lca_period": "FY2025 Q4 cumulative",
+    "lca_source": "https://www.dol.gov/sites/dolgov/files/ETA/oflc/pdfs/LCA_Disclosure_Data_FY2025_Q4.xlsx",
+    "lca_status": "未匹配到记录（不代表不担保）",
+    "location": "Bellevue, Washington, United States; Costa Mesa, California, United States",
+    "new": true,
+    "posted": "2026-12-16",
+    "posted_at": "2026-12-16T19:02:57+00:00",
+    "posted_relative": "",
+    "review": "Early-career signals — verify",
+    "salary": "",
+    "score": 65,
+    "skills": "",
+    "stale": false,
+    "title": "2027 Product Sourcing Engineer Intern",
+    "updated": "2026-12-16",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5296461007?gh_jid=5296461007",
+    "visa": "Unknown",
+    "visa_evidence": ""
+  },
   "Anduril|5316453007": {
     "active": true,
     "california": true,
@@ -1587,7 +1621,7 @@
     "visa_evidence": ""
   },
   "Figure AI|4606072006": {
-    "active": true,
+    "active": false,
     "california": true,
     "company": "Figure AI",
     "deadline": "",
@@ -2372,6 +2406,40 @@
     "visa": "Manual visa review",
     "visa_evidence": ""
   },
+  "Kairos Power|6266759004": {
+    "active": true,
+    "california": false,
+    "company": "Kairos Power",
+    "deadline": "",
+    "experience": "2+ years of relevant experience in process engineering, pilot plant operations, process development, manufacturing, or ex",
+    "first_seen": "2026-12-16",
+    "first_seen_at": "2026-12-16T21:41:21+00:00",
+    "graduation": "目标毕业 2027-05；未确认毕业条件",
+    "graduation_status": "review",
+    "key": "Kairos Power|6266759004",
+    "kind": "Full-time / verify",
+    "last_seen": "2026-12-16",
+    "lca_count": null,
+    "lca_names": "",
+    "lca_period": "FY2025 Q4 cumulative",
+    "lca_source": "https://www.dol.gov/sites/dolgov/files/ETA/oflc/pdfs/LCA_Disclosure_Data_FY2025_Q4.xlsx",
+    "lca_status": "未匹配到记录（不代表不担保）",
+    "location": "Albuquerque, NM",
+    "new": true,
+    "posted": "2026-12-16",
+    "posted_at": "2026-12-16T19:41:10+00:00",
+    "posted_relative": "",
+    "review": "Early-career signals — verify",
+    "salary": "",
+    "score": 67,
+    "skills": "chemical engineering, troubleshooting, data analysis",
+    "stale": false,
+    "title": "Pilot Plant Test Engineer, Salt Production Facility ",
+    "updated": "2026-12-16",
+    "url": "https://job-boards.greenhouse.io/kairospower/jobs/6266759004",
+    "visa": "Manual visa review",
+    "visa_evidence": ""
+  },
   "Lucid Motors|5213750007": {
     "active": true,
     "california": true,
@@ -2441,7 +2509,7 @@
     "visa_evidence": ""
   },
   "Lucid Motors|5277813007": {
-    "active": true,
+    "active": false,
     "california": true,
     "company": "Lucid Motors",
     "deadline": "",
@@ -3304,7 +3372,7 @@
     "visa_evidence": ""
   },
   "PsiQuantum|7761881003": {
-    "active": true,
+    "active": false,
     "california": true,
     "company": "PsiQuantum",
     "deadline": "",
@@ -3774,7 +3842,7 @@
     "skills": "",
     "stale": false,
     "title": "Manufacturing Engineer 1, Unpressurized Structures",
-    "updated": "2026-11-30",
+    "updated": "2026-12-16",
     "url": "https://boards.greenhouse.io/relativity/jobs/8861691002?gh_jid=8861691002",
     "visa": "Unknown",
     "visa_evidence": ""
@@ -4154,7 +4222,7 @@
     "visa_evidence": ""
   },
   "Relativity Space|8924163002": {
-    "active": true,
+    "active": false,
     "california": true,
     "company": "Relativity Space",
     "deadline": "",
@@ -9696,7 +9764,7 @@
     "visa_evidence": ""
   },
   "SpaceX|8980216002": {
-    "active": true,
+    "active": false,
     "california": true,
     "company": "SpaceX",
     "deadline": "",
@@ -10100,8 +10168,8 @@
     "skills": "matlab",
     "stale": false,
     "title": "Manufacturing Engineering Internship - Spring 2027",
-    "updated": "2026-12-01",
-    "url": "https://job-boards.greenhouse.io/vardaspace/jobs/7824767003",
+    "updated": "2026-12-16",
+    "url": "https://job-boards.greenhouse.io/vardaspace/jobs/7824767003?gh_jid=7824767003",
     "visa": "Manual visa review",
     "visa_evidence": ""
   },
@@ -10134,8 +10202,8 @@
     "skills": "troubleshooting, python",
     "stale": false,
     "title": "Vehicle Integration & Test Internship - Spring 2027",
-    "updated": "2026-12-01",
-    "url": "https://job-boards.greenhouse.io/vardaspace/jobs/7824772003",
+    "updated": "2026-12-16",
+    "url": "https://job-boards.greenhouse.io/vardaspace/jobs/7824772003?gh_jid=7824772003",
     "visa": "Manual visa review",
     "visa_evidence": ""
   },
@@ -10168,8 +10236,8 @@
     "skills": "troubleshooting, python",
     "stale": false,
     "title": "Site Reliability Internship - Spring 2027",
-    "updated": "2026-12-01",
-    "url": "https://job-boards.greenhouse.io/vardaspace/jobs/7824814003",
+    "updated": "2026-12-16",
+    "url": "https://job-boards.greenhouse.io/vardaspace/jobs/7824814003?gh_jid=7824814003",
     "visa": "Manual visa review",
     "visa_evidence": ""
   },
@@ -10203,7 +10271,7 @@
     "stale": false,
     "title": "Payload Systems Integration & Test Engineer II",
     "updated": "2026-12-16",
-    "url": "https://job-boards.greenhouse.io/vardaspace/jobs/7996649003",
+    "url": "https://job-boards.greenhouse.io/vardaspace/jobs/7996649003?gh_jid=7996649003",
     "visa": "Manual visa review",
     "visa_evidence": ""
   },
@@ -10236,8 +10304,8 @@
     "skills": "matlab",
     "stale": false,
     "title": "Manufacturing Engineering Internship - Summer 2027",
-    "updated": "2026-12-01",
-    "url": "https://job-boards.greenhouse.io/vardaspace/jobs/8010166003",
+    "updated": "2026-12-16",
+    "url": "https://job-boards.greenhouse.io/vardaspace/jobs/8010166003?gh_jid=8010166003",
     "visa": "Manual visa review",
     "visa_evidence": ""
   },
@@ -10270,8 +10338,8 @@
     "skills": "troubleshooting, python",
     "stale": false,
     "title": "Vehicle Integration & Test Internship - Summer 2027",
-    "updated": "2026-12-01",
-    "url": "https://job-boards.greenhouse.io/vardaspace/jobs/8010170003",
+    "updated": "2026-12-16",
+    "url": "https://job-boards.greenhouse.io/vardaspace/jobs/8010170003?gh_jid=8010170003",
     "visa": "Manual visa review",
     "visa_evidence": ""
   },
@@ -10305,7 +10373,7 @@
     "stale": false,
     "title": "Materials and Process Engineer II",
     "updated": "2026-12-16",
-    "url": "https://job-boards.greenhouse.io/vardaspace/jobs/8197068003",
+    "url": "https://job-boards.greenhouse.io/vardaspace/jobs/8197068003?gh_jid=8197068003",
     "visa": "Manual visa review",
     "visa_evidence": ""
   },
@@ -10338,8 +10406,8 @@
     "skills": "troubleshooting, python",
     "stale": false,
     "title": "Site Reliability Internship - Summer 2027",
-    "updated": "2026-12-01",
-    "url": "https://job-boards.greenhouse.io/vardaspace/jobs/8198267003",
+    "updated": "2026-12-16",
+    "url": "https://job-boards.greenhouse.io/vardaspace/jobs/8198267003?gh_jid=8198267003",
     "visa": "Manual visa review",
     "visa_evidence": ""
   },
@@ -10373,7 +10441,7 @@
     "stale": false,
     "title": "Spacecraft Systems Integration & Test Engineer",
     "updated": "2026-12-16",
-    "url": "https://job-boards.greenhouse.io/vardaspace/jobs/8208956003",
+    "url": "https://job-boards.greenhouse.io/vardaspace/jobs/8208956003?gh_jid=8208956003",
     "visa": "Manual visa review",
     "visa_evidence": ""
   }
